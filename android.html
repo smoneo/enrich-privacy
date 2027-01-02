@@ -13,12 +13,13 @@
 <p>smoneo · Enrich for Android · Updated 2 January 2027</p>
 <h1>Enrich for Android privacy policy</h1>
 <p>Enrich is an Android app by smoneo for watching Twitch recordings from several channels together, with replay chat. It is independent of Twitch. This policy covers the Android app only. The Chrome and Firefox extension has <a href="https://smoneo.github.io/enrich-privacy/">its own policy</a>.</p>
-<p><strong>In short:</strong> Enrich has no accounts of its own, no ads of its own and no analytics, and smoneo runs no server that receives your data. Your phone contacts Twitch and three emote services directly. Everything Enrich remembers stays on your phone.</p>
+<p><strong>In short:</strong> Enrich has no accounts of its own, no ads of its own and no analytics, and smoneo runs no server that receives your data. Your phone contacts Twitch and three emote services directly, and Hugging Face if you turn on live captions. Everything Enrich remembers stays on your phone.</p>
 
 <h2>What your phone sends, and to whom</h2>
 <ul>
 <li><strong>Twitch:</strong> the channels you save, the text you type to search for a channel, and the recordings and positions you open. Twitch uses these to answer with streams, pictures, games, clip counts, video and chat. Videos play in Twitch's own embedded player, which can show ads, set cookies and measure viewing. Twitch handles all of this under its <a href="https://www.twitch.tv/p/en/legal/privacy-notice/">privacy notice</a>.</li>
 <li><strong>BetterTTV, FrankerFaceZ and 7TV:</strong> the channel whose chat is being loaded, as its Twitch name or number, to get that channel's emotes, and requests for the emote pictures. Turn off their emotes in Settings to stop these requests.</li>
+<li><strong>Hugging Face:</strong> only if you turn on live captions and accept the download, requests for the speech model they need. Sound and captions are not sent.</li>
 <li><strong>Google:</strong> Enrich shows its pages with Android System WebView, a part of Android made by Google. If you share usage and diagnostics with Google on your phone, WebView can send Google <a href="https://developer.android.com/develop/ui/views/layout/webapps/webview-privacy">usage statistics and crash reports</a>. Enrich does not receive them.</li>
 </ul>
 <p>As with any website, these services also receive your IP address and basic details about your phone and its WebView version, and may keep their own records. Enrich connects to them over HTTPS.</p>
@@ -26,6 +27,9 @@
 <h2>If you sign in to Twitch</h2>
 <p>Signing in is optional. Enrich opens Twitch's own sign-in page inside the app. Enrich does not read what you type there. It checks whether Twitch has saved a sign-in on your phone, and does not use, copy or send that sign-in anywhere.</p>
 <p>While you are signed in, Twitch's player can save how far you watch to your Twitch account. Enrich also opens the Twitch videos pages of channels you saved, out of sight, and reads the watched bars Twitch shows you there. Twitch receives this like an ordinary visit to those pages. Enrich keeps these positions only until the app closes.</p>
+
+<h2>If you turn on live captions</h2>
+<p>Live captions are off until you turn them on in Settings. Enrich then recognises speech from every video on screen, including muted ones, on your phone. It does not send or save the sound or the captions. Enrich asks before it downloads the speech model. Your permission and the model stay on your phone until you clear Enrich's storage or uninstall it.</p>
 
 <h2>If you report or block someone in chat</h2>
 <p>Enrich receives no reports. When you choose to report on Twitch, Enrich copies the person's name, their message and a link to that moment in the recording to your phone's clipboard, and opens Twitch's own report page inside the app. Opening it tells Twitch whom you want to report. Twitch receives what you then choose, paste and submit there, under its privacy notice.</p>
